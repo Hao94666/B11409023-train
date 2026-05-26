@@ -1,0 +1,3 @@
+breakfast--100@@eat
+bus--20@@walk
+dinner--150@@eat
